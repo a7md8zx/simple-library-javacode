@@ -9,6 +9,7 @@ package cec111;
  - Fees collected during the session
 
  It also updates class-level totals shared by all members.
+ lliiuu
 */
 public class Member {
 
@@ -108,5 +109,6 @@ public class Member {
     public String getName() { return name; }
     public int getBorrowedCount() { return borrowedCount; }
 }
+
 
 
