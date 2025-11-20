@@ -18,6 +18,7 @@ import java.util.Scanner;
  - Tracks session statistics for each member
  - Tracks total statistics for the administrator
  nnnnnnn
+ mmmmm
 */
 public class LibrarySimulator {
 
@@ -178,4 +179,5 @@ public class LibrarySimulator {
         input.close();
     }
 }
+
 
