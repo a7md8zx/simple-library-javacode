@@ -17,6 +17,7 @@ import java.util.Scanner;
  - Provides menu operations (borrow, return, view count)
  - Tracks session statistics for each member
  - Tracks total statistics for the administrator
+ nnnnnnn
 */
 public class LibrarySimulator {
 
@@ -177,3 +178,4 @@ public class LibrarySimulator {
         input.close();
     }
 }
+
