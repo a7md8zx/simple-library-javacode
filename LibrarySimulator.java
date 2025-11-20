@@ -1,13 +1,6 @@
 package cec111;
 
 /*
- Names: _______________________________
- IDs: _________________________________
- Section: ____________________________
- Project: Phase 2
-*/
-
-/*
  This class represents a library member.
  It stores:
  - Member information (id, name)
@@ -115,4 +108,5 @@ public class Member {
     public String getName() { return name; }
     public int getBorrowedCount() { return borrowedCount; }
 }
+
 
